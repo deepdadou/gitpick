@@ -1,0 +1,25 @@
+{
+  "name": "@mazhu/gitpick",
+  "version": "1.0.0",
+  "description": "Git Cherry-Pick Assistant - simplify cherry-pick workflow",
+  "main": "src/index.js",
+  "bin": {
+    "gitpick": "bin/gitpick.js"
+  },
+  "scripts": {
+    "start": "node bin/gitpick.js",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "keywords": [
+    "git",
+    "cherry-pick",
+    "cli"
+  ],
+  "author": "Mike Wang",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "inquirer": "^8.2.5"
+  }
+}
